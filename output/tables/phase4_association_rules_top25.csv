@@ -1,0 +1,26 @@
+antecedents,consequents,support,confidence,lift
+"Payment_UPI, TimeOfDay_Afternoon",Value_Value_Low,0.0384,0.3445,1.0331
+"Distance_Distance_High, Vehicle_Go Mini",Payment_UPI,0.0307,0.4636,1.03
+Payment_Credit Card,Value_Value_Med,0.0344,0.3436,1.0289
+"Status_Completed, Vehicle_Go Sedan",TimeOfDay_Morning,0.0349,0.3124,1.0288
+"Payment_UPI, TimeOfDay_Evening",Distance_Distance_Med,0.0452,0.3422,1.0265
+"Distance_Distance_Med, Payment_UPI",TimeOfDay_Evening,0.0452,0.3014,1.0262
+"Distance_Distance_High, TimeOfDay_Morning",Value_Value_High,0.0347,0.3411,1.0254
+"TimeOfDay_Afternoon, Value_Value_Low",Payment_UPI,0.0384,0.4614,1.0252
+Payment_Uber Wallet,TimeOfDay_Evening,0.0362,0.3007,1.0238
+"Distance_Distance_High, Value_Value_High",TimeOfDay_Morning,0.0347,0.3109,1.0237
+"TimeOfDay_Morning, Value_Value_High",Distance_Distance_High,0.0347,0.3409,1.0229
+"TimeOfDay_Morning, Vehicle_Go Sedan",Status_Completed,0.0349,0.6333,1.022
+"TimeOfDay_Morning, Value_Value_Low",Distance_Distance_Low,0.0345,0.3404,1.0213
+"Distance_Distance_Low, Payment_UPI",Value_Value_Low,0.0513,0.3404,1.0208
+"Status_Completed, Value_Value_High",TimeOfDay_Morning,0.0641,0.3099,1.0207
+"TimeOfDay_Evening, Value_Value_High",Distance_Distance_Med,0.0332,0.34,1.0198
+"Distance_Distance_Low, Status_Completed",TimeOfDay_Morning,0.0639,0.3096,1.0196
+Vehicle_eBike,Payment_UPI,0.0323,0.4588,1.0195
+"Distance_Distance_High, Payment_UPI",TimeOfDay_Morning,0.0462,0.3096,1.0194
+"Value_Value_High, Vehicle_Go Mini",Payment_UPI,0.0306,0.4586,1.0189
+"TimeOfDay_Morning, Value_Value_Med",Distance_Distance_Low,0.0342,0.3395,1.0185
+"Distance_Distance_High, Payment_UPI",Value_Value_High,0.0506,0.3386,1.0179
+"TimeOfDay_Morning, Value_Value_High",Status_Completed,0.0641,0.6308,1.0178
+"Payment_UPI, Value_Value_Low",Distance_Distance_Low,0.0513,0.3393,1.0178
+"Status_Completed, Vehicle_Bike",Payment_UPI,0.0426,0.4581,1.0177

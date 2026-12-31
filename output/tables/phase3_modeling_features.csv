@@ -1,0 +1,66 @@
+Feature
+Avg VTAT
+Avg CTAT
+Booking Value
+Ride Distance
+Driver Ratings
+Customer Rating
+Month
+Weekend
+Hour
+Vehicle Type_Bike
+Vehicle Type_Go Mini
+Vehicle Type_Go Sedan
+Vehicle Type_Premier Sedan
+Vehicle Type_Uber XL
+Vehicle Type_eBike
+Pickup Location_Badarpur
+Pickup Location_Barakhamba Road
+Pickup Location_Dwarka Sector 21
+Pickup Location_Greater Kailash
+Pickup Location_Inderlok
+Pickup Location_Jasola
+Pickup Location_Kanhaiya Nagar
+Pickup Location_Khandsa
+Pickup Location_Madipur
+Pickup Location_Mehrauli
+Pickup Location_Other
+Pickup Location_Pataudi Chowk
+Pickup Location_Pragati Maidan
+Pickup Location_Saket
+Pickup Location_Shivaji Park
+Pickup Location_Subhash Chowk
+Pickup Location_Tagore Garden
+Pickup Location_Tilak Nagar
+Pickup Location_Udyog Vihar
+Pickup Location_Vishwavidyalaya
+Drop Location_Basai Dhankot
+Drop Location_Cyber Hub
+Drop Location_Gurgaon Railway Station
+Drop Location_Gurgaon Sector 56
+Drop Location_Hauz Khas
+Drop Location_Kalkaji
+Drop Location_Kashmere Gate ISBT
+Drop Location_Lajpat Nagar
+Drop Location_Lok Kalyan Marg
+Drop Location_Madipur
+Drop Location_Moolchand
+Drop Location_Narsinghpur
+Drop Location_Nehru Place
+Drop Location_New Colony
+Drop Location_Other
+Drop Location_Paharganj
+Drop Location_Punjabi Bagh
+Drop Location_Sarai Kale Khan
+Drop Location_Shastri Nagar
+Drop Location_Udyog Vihar
+Payment Method_Credit Card
+Payment Method_Debit Card
+Payment Method_UPI
+Payment Method_Uber Wallet
+DayOfWeek_Monday
+DayOfWeek_Saturday
+DayOfWeek_Sunday
+DayOfWeek_Thursday
+DayOfWeek_Tuesday
+DayOfWeek_Wednesday

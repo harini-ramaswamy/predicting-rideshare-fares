@@ -1,0 +1,2 @@
+ccp_alpha,criterion,max_depth,max_features,min_samples_split,splitter,Best CV Accuracy
+0.000255214126698307,gini,5,sqrt,10,best,0.6196666666666667

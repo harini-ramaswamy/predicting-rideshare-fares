@@ -1,0 +1,2 @@
+metric,n_neighbors,weights,Best CV Accuracy
+manhattan,11,uniform,0.5899166666666668

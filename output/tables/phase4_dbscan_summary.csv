@@ -1,0 +1,6 @@
+Parameter,Value
+eps,1.58
+min_samples,14.0
+n_clusters,1.0
+n_noise_points,203.0
+noise_fraction,0.025

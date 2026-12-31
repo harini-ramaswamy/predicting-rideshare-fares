@@ -1,0 +1,7 @@
+Original Categorical Features,Encoding Method
+Booking Status,One-Hot Encoding with drop_first=True
+Vehicle Type,One-Hot Encoding with drop_first=True
+Pickup Location,One-Hot Encoding with drop_first=True
+Drop Location,One-Hot Encoding with drop_first=True
+Payment Method,One-Hot Encoding with drop_first=True
+DayOfWeek,One-Hot Encoding with drop_first=True
